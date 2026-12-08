@@ -1,0 +1,25 @@
+{
+  "name": "mcp-site-crawler-links-tables",
+  "version": "1.0.3",
+  "description": "MCP server for Site Crawler for Links and Tables. Crawl a site and get links, download links, HTML tables as rows, and lists. No code, no AI. Runs on Apify. Clay-ready output.",
+  "mcpServers": {
+    "mcp-site-crawler-links-tables": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-site-crawler-links-tables"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
