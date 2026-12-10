@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-site-crawler-links-tables"
+        "@mambalabsdev/mcp-site-crawler-links-tables@1.0.3"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
