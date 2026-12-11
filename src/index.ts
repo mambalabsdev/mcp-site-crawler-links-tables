@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Crawl a website for links and tables",
     description:
-      "Crawl a website from a start address over plain HTTP and return one row per page with internal links, external links, file download links, HTML tables as rows, and lists. No AI and no browser, so pages built by JavaScript return little. Obeys robots.txt by default. Pay per event on Apify: 0.006 USD per page.",
+      "Crawl a website from a start address over plain HTTP and return one row per page with internal links, external links, file download links, HTML tables as rows, lists, and on page SEO basics (meta_description, h1, canonical_url, word_count). No AI and no browser, so pages built by JavaScript return little. Obeys robots.txt by default. Pay per event on Apify: 0.006 USD per page.",
     annotations: {
       title: "Crawl a website for links and tables",
       readOnlyHint: false,
