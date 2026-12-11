@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Site Crawler for Links and Tables actor on Apify. Crawl a website and get its links, download links, tables, and lists as rows.
 
+![Site Crawler for Links and Tables output sample](docs/screenshots/site-crawler-links-tables.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
